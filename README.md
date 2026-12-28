@@ -80,8 +80,4 @@
 
 ---
 
-<div align="center">
 
-### 💫 "Building intelligent software that transforms ideas into impactful solutions."
-
-</div>
